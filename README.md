@@ -6,7 +6,7 @@ ChMateでAA雑談を楽しむためのAndroidアプリです。レスのAAを拡
 
 ## ダウンロード
 
-[配布中のバージョンを見る](https://github.com/togamemomo/AA-Support-Releases/releases)
+[配布中のバージョンを見る](https://github.com/togamemomo/AA-Support/releases)
 
 Android 8.0以上が対象です。リリースページの **Assets** を開き、末尾が `.apk` のファイルを選んでください。`Source code` はインストールには使いません。
 
