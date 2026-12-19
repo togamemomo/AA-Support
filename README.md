@@ -13,7 +13,7 @@ Android 8.0以上が対象です。リリースページの **Assets** を開き
 α版のため、動作が不安定な場合があります。
 
 ## ホーム画面
-![ホーム画面](<img src="AA−Support-0.7.3" width="250">)
+<img src="AA−Support-0.7.3" width="250">
 
 
 ## ChMateからの使い方
